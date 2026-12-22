@@ -7,8 +7,11 @@ The pages people share have one moment the scroll performs: a camera that moves 
 that parts, a route that draws itself. This skill builds those, starting from the **complete source of
 real, shipped Scrolltide builds**, not a description of one.
 
-![Six of the free builds running: NAÏADE's jewellery scroll film, Étale's perfume film, Heliotrope's dithered marble bust, SELENE's earthrise, Otis's stretchable face and Glacier's poster hero](docs/free-builds.gif)
-<sub>Six of the twelve builds that ship free with the skill. Top: NAÏADE, Étale. Middle: Heliotrope, SELENE. Bottom: Otis, Glacier.</sub>
+<p align="center">
+  <img src="docs/free-builds.gif" alt="Six of the free builds running: NAÏADE's jewellery scroll film, Étale's perfume film, Heliotrope's dithered marble bust, SELENE's earthrise, Otis's stretchable face and Glacier's poster hero" width="100%">
+</p>
+
+<p align="center"><sub>Six of the twelve builds that ship free with the skill. Top: NAÏADE, Étale. Middle: Heliotrope, SELENE. Bottom: Otis, Glacier.</sub></p>
 
 ## What Claude does with it
 
