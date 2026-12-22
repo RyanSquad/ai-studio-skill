@@ -7,8 +7,8 @@ The pages people share have one moment the scroll performs: a camera that moves 
 that parts, a route that draws itself. This skill builds those, starting from the **complete source of
 real, shipped Scrolltide builds**, not a description of one.
 
-![The nine free builds in this skill](docs/free-shelf.jpg)
-<sub>The nine builds that ship with the skill. Top row: NAÏADE, SELENE, Otis. Middle: Visor, Fluxora, Aurora. Bottom: Monsoon, Glacier, Drop a Line.</sub>
+![Six of the free builds running: NAÏADE's jewellery scroll film, Étale's perfume film, Heliotrope's dithered marble bust, SELENE's earthrise, Otis's stretchable face and Glacier's poster hero](docs/free-builds.gif)
+<sub>Six of the twelve builds that ship free with the skill. Top: NAÏADE, Étale. Middle: Heliotrope, SELENE. Bottom: Otis, Glacier.</sub>
 
 ## What Claude does with it
 
@@ -26,9 +26,10 @@ ready for Lovable, Bolt, v0, Cursor or Windsurf.
 
 ## What's inside
 
-- **Nine free builds** (`library/`): the complete source of real projects, byte-identical to the
-  Scrolltide library. A 481-frame scroll film storefront, a six-layer parallax expedition site, a
-  stretchable WebGL face, five cinematic heroes and a WebGL contact footer.
+- **Twelve free builds** (`library/`): the complete source of real projects, byte-identical to the
+  Scrolltide library. A 481-frame scroll film storefront, a three.js perfume film with nothing
+  pre-rendered, a six-layer parallax expedition site, a stretchable WebGL face, a dithered marble
+  bust, a living lake painting, five cinematic heroes and a WebGL contact footer.
 - **The house style** (`house-style.md`): grounds, accent, type, shape, motion and scroll lengths,
   **measured from 317 published Scrolltide builds**, not made up.
 - **Scroll patterns** (`patterns/`): working vanilla code for the single scroll loop, frame-sequence
@@ -76,13 +77,35 @@ npm i -D playwright && npx playwright install chromium
 |---|---|---|
 | NAÏADE | A 481-frame film played by the scrollbar, product cards on the holds | [scrolltide.co/templates/naiade](https://www.scrolltide.co/templates/naiade?utm_source=github&utm_medium=readme&utm_campaign=ai-studio) |
 | SELENE | Six layers part to an earthrise; a route draws itself; a reel slides past | [scrolltide.co/templates/selene](https://www.scrolltide.co/templates/selene?utm_source=github&utm_medium=readme&utm_campaign=ai-studio) |
+| Étale | One three.js camera move: a scallop opens on caustic water, the camera dives through the surface | [scrolltide.co/templates/etale](https://www.scrolltide.co/templates/etale?utm_source=github&utm_medium=readme&utm_campaign=ai-studio) |
 | Otis | Grab a cartoon face and pull it like taffy (WebGL2) | [scrolltide.co/templates/otis](https://www.scrolltide.co/templates/otis?utm_source=github&utm_medium=readme&utm_campaign=ai-studio) |
+| Heliotrope | A marble bust printed live as a dither, turning to follow your cursor (WebGL2) | [scrolltide.co/templates/heliotrope](https://www.scrolltide.co/templates/heliotrope?utm_source=github&utm_medium=readme&utm_campaign=ai-studio) |
+| saanjh | A painted dusk lake whose water ripples under the cursor and mirrors the palace (WebGL2) | [scrolltide.co/templates/saanjh](https://www.scrolltide.co/templates/saanjh?utm_source=github&utm_medium=readme&utm_campaign=ai-studio) |
 | Visor | Giant type split around a headset film, fanned cards | [scrolltide.co/templates/visor](https://www.scrolltide.co/templates/visor?utm_source=github&utm_medium=readme&utm_campaign=ai-studio) |
 | Fluxora | Ember agency hero, one italic serif word | [scrolltide.co/templates/fluxora](https://www.scrolltide.co/templates/fluxora?utm_source=github&utm_medium=readme&utm_campaign=ai-studio) |
 | Aurora | Dark film hero, copy anchored bottom-left | [scrolltide.co/templates/aurora](https://www.scrolltide.co/templates/aurora?utm_source=github&utm_medium=readme&utm_campaign=ai-studio) |
 | Monsoon | Bright misty film, dark type, frosted nav | [scrolltide.co/templates/monsoon](https://www.scrolltide.co/templates/monsoon?utm_source=github&utm_medium=readme&utm_campaign=ai-studio) |
 | Glacier | Exhibition-poster hero with a glass dock | [scrolltide.co/templates/glacier](https://www.scrolltide.co/templates/glacier?utm_source=github&utm_medium=readme&utm_campaign=ai-studio) |
 | Drop a Line | WebGL mesh-gradient contact footer | [scrolltide.co/sections](https://www.scrolltide.co/sections?utm_source=github&utm_medium=readme&utm_campaign=ai-studio#s-drop-a-line) |
+
+## The full library
+
+The twelve builds in this skill are a free sample of the
+[Scrolltide library](https://www.scrolltide.co/?utm_source=github&utm_medium=readme&utm_campaign=ai-studio&utm_content=full-library):
+700+ builds, every one written the same way. A Yearly or Lifetime plan unlocks all of it:
+
+- **200+ complete websites**: scroll films, parallax stages and WebGL heroes, each the full source in
+  one prompt, ready for Claude Code, Lovable, Bolt, v0 or Cursor
+- **40+ sections**: footers, pricing, features, contact and calls to action
+- **160+ interactive components, 270+ animated shaders and 30+ app screens**
+- **The [Scrolltide MCP](https://www.scrolltide.co/mcp?utm_source=github&utm_medium=readme&utm_campaign=ai-studio&utm_content=full-library)**,
+  so Claude can search the whole library and pull any build straight into your project (this skill
+  uses it as soon as it's connected)
+- **Use them in your own and your clients' sites**
+
+Monthly unlocks the core library: 150+ of the websites and every section.
+
+**[See the plans →](https://www.scrolltide.co/pricing?utm_source=github&utm_medium=readme&utm_campaign=ai-studio&utm_content=full-library)**
 
 ## Other free Scrolltide skills
 
@@ -92,14 +115,6 @@ npm i -D playwright && npx playwright install chromium
 | [Shaders](https://github.com/scrolltide/shaders-skill) | Animated WebGL backgrounds as single-file React components |
 | [Sections](https://github.com/scrolltide/sections-skill) | Footers, pricing and other sections that drop into any site |
 | [UI](https://github.com/scrolltide/ui-skill) | Dashboards and app screens with data that adds up |
-
-## More builds
-
-These nine are the free shelf of the [Scrolltide library](https://www.scrolltide.co/?utm_source=github&utm_medium=readme&utm_campaign=ai-studio&utm_content=more),
-which has 370+ templates, sections, components, UI screens and shaders written the same way. On the
-Yearly and Lifetime plans, the [Scrolltide MCP](https://www.scrolltide.co/mcp?utm_source=github&utm_medium=readme&utm_campaign=ai-studio&utm_content=more)
-lets Claude search the whole library and pull a build straight into your project; this skill uses it
-automatically when it's connected.
 
 ## Maintaining
 
